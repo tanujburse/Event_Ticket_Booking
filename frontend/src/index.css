@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply bg-paper font-body text-ink antialiased;
+  }
+  body {
+    @apply min-h-screen;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-display;
+  }
+  :focus-visible {
+    outline: 2px solid theme("colors.ink.DEFAULT");
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply bg-ink text-white hover:bg-ink-soft disabled:hover:bg-ink;
+  }
+  .btn-ghost {
+    @apply border border-line bg-white text-ink hover:bg-paper disabled:hover:bg-white;
+  }
+  .btn-danger {
+    @apply bg-rose-600 text-white hover:bg-rose-700 disabled:hover:bg-rose-600;
+  }
+  .btn-sm {
+    @apply px-3 py-1.5 text-xs;
+  }
+
+  .field {
+    @apply w-full rounded-lg border border-line bg-white px-3 py-2.5 text-sm text-ink placeholder:text-ink-faint;
+  }
+  .field[aria-invalid="true"] {
+    @apply border-rose-500;
+  }
+  .label {
+    @apply mb-1.5 block text-sm font-medium text-ink;
+  }
+
+  .chip {
+    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium ring-1 ring-inset;
+  }
+
+  /* The signature element: a ticket with a perforated tear line. */
+  .ticket {
+    @apply relative flex flex-col overflow-hidden rounded-2xl border border-line bg-white;
+  }
+  .ticket-perf {
+    position: relative;
+    border-top: 2px dashed theme("colors.line");
+  }
+  .ticket-perf::before,
+  .ticket-perf::after {
+    content: "";
+    position: absolute;
+    top: -11px;
+    width: 20px;
+    height: 20px;
+    border-radius: 9999px;
+    border: 1px solid theme("colors.line");
+    background: theme("colors.paper");
+  }
+  .ticket-perf::before {
+    left: -11px;
+  }
+  .ticket-perf::after {
+    right: -11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
