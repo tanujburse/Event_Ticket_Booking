@@ -37,7 +37,7 @@ cancel bookings. Administrators manage events and seat inventory.
 |GET|`/api/bookings/me`|signed in|
 |POST|`/api/bookings/:id/cancel`|booking owner|
 
-Search parameters: `q`, `name`, `venue`, `category`, `date\_from`, `date\_to`, `min\_price`, `max\_price`.
+Search parameters: `q`, `name`, `venue`, `category`, `date\\\_from`, `date\\\_to`, `min\\\_price`, `max\\\_price`.
 
 ## Run locally
 
@@ -46,14 +46,14 @@ Search parameters: `q`, `name`, `venue`, `category`, `date\_from`, `date\_to`, `
 ```bash
 cd backend
 python -m venv venv
-source venv/bin/activate        # Windows: venv\\Scripts\\activate
+source venv/bin/activate        # Windows: venv\\\\Scripts\\\\activate
 pip install -r requirements.txt
 python manage.py migrate
-python manage.py seed\_demo      # optional: demo accounts + sample events
+python manage.py seed\\\_demo      # optional: demo accounts + sample events
 python manage.py runserver      # http://127.0.0.1:8000
 ```
 
-Demo logins from `seed\_demo`: `admin` / `Admin@12345` and `demo` / `Demo@12345`.
+Demo logins from `seed\\\_demo`: `admin` / `Admin@12345` and `demo` / `Demo@12345`.
 Create your own admin with `python manage.py createsuperuser`.
 
 ### Frontend
@@ -184,10 +184,10 @@ The suite contains **74 automated tests** across three apps, covering success pa
 
 ### Test report
 
-TODO: run the command above and paste the actual test results here, for example:
+TODO: 
 
 ```text
-Ran 74 tests in 3.456ss
+Ran 74 tests in 47.257ss
 
 OK
 ```
@@ -227,5 +227,5 @@ This experience helped me learn how to use AI as a development assistant rather 
 
 Overall, AI helped improve my productivity, but reviewing, testing, and understanding the final solution remain important responsibilities of the developer.
 
-AI chat history is in the [`prompts/`](prompts/) folder, exported as-is.
+
 

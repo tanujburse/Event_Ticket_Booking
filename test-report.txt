@@ -1,1 +1,110 @@
-Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+Creating test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+Found 74 test(s).
+Operations to perform:
+  Synchronize unmigrated apps: accounts, corsheaders, messages, rest_framework, staticfiles
+  Apply all migrations: admin, auth, bookings, contenttypes, events, sessions
+Synchronizing apps without migrations:
+  Creating tables...
+    Running deferred SQL...
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying auth.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying events.0001_initial... OK
+  Applying bookings.0001_initial... OK
+  Applying sessions.0001_initial...test_admin_role_is_reported (accounts.tests.LoginTests.test_admin_role_is_reported) ... ok
+test_login_with_email (accounts.tests.LoginTests.test_login_with_email) ... ok
+test_login_with_username_returns_tokens_and_user (accounts.tests.LoginTests.test_login_with_username_returns_tokens_and_user) ... ok
+test_missing_credentials_return_400 (accounts.tests.LoginTests.test_missing_credentials_return_400) ... ok
+test_wrong_password_returns_401 (accounts.tests.LoginTests.test_wrong_password_returns_401) ... ok
+test_duplicate_email_is_rejected (accounts.tests.RegisterTests.test_duplicate_email_is_rejected) ... ok
+test_duplicate_username_is_rejected_case_insensitively (accounts.tests.RegisterTests.test_duplicate_username_is_rejected_case_insensitively) ... ok
+test_missing_fields_are_rejected (accounts.tests.RegisterTests.test_missing_fields_are_rejected) ... ok
+test_register_cannot_grant_admin_rights (accounts.tests.RegisterTests.test_register_cannot_grant_admin_rights) ... ok
+test_register_creates_regular_user_and_returns_tokens (accounts.tests.RegisterTests.test_register_creates_regular_user_and_returns_tokens) ... ok
+test_weak_password_is_rejected (accounts.tests.RegisterTests.test_weak_password_is_rejected) ... ok
+test_access_token_from_login_authenticates_requests (accounts.tests.TokenAuthTests.test_access_token_from_login_authenticates_requests) ... ok
+test_garbage_token_is_rejected (accounts.tests.TokenAuthTests.test_garbage_token_is_rejected) ... ok
+test_protected_endpoint_requires_token (accounts.tests.TokenAuthTests.test_protected_endpoint_requires_token) ... ok
+test_refresh_token_issues_new_access_token (accounts.tests.TokenAuthTests.test_refresh_token_issues_new_access_token) ... ok
+test_booking_requires_authentication (bookings.tests.BookTicketsTests.test_booking_requires_authentication) ... ok
+test_can_book_all_remaining_seats_then_event_is_sold_out (bookings.tests.BookTicketsTests.test_can_book_all_remaining_seats_then_event_is_sold_out) ... ok
+test_invalid_ticket_counts_are_rejected_and_seats_unchanged (bookings.tests.BookTicketsTests.test_invalid_ticket_counts_are_rejected_and_seats_unchanged) ... ok
+test_more_tickets_than_seats_is_rejected_and_seats_unchanged (bookings.tests.BookTicketsTests.test_more_tickets_than_seats_is_rejected_and_seats_unchanged) ... ok
+test_multiple_users_share_the_same_inventory (bookings.tests.BookTicketsTests.test_multiple_users_share_the_same_inventory) ... ok
+test_past_event_cannot_be_booked (bookings.tests.BookTicketsTests.test_past_event_cannot_be_booked) ... ok
+test_successful_booking_is_recorded_and_seats_decrease (bookings.tests.BookTicketsTests.test_successful_booking_is_recorded_and_seats_decrease) ... ok
+test_total_uses_ticket_price_at_time_of_booking (bookings.tests.BookTicketsTests.test_total_uses_ticket_price_at_time_of_booking) ... ok
+test_unknown_event_is_404 (bookings.tests.BookTicketsTests.test_unknown_event_is_404) ... ok
+test_admins_cannot_cancel_other_users_bookings (bookings.tests.CancelBookingTests.test_admins_cannot_cancel_other_users_bookings) ... ok
+test_booking_cannot_be_cancelled_twice (bookings.tests.CancelBookingTests.test_booking_cannot_be_cancelled_twice) ... ok
+test_cancel_requires_authentication (bookings.tests.CancelBookingTests.test_cancel_requires_authentication) ... ok
+test_cannot_cancel_after_event_has_started (bookings.tests.CancelBookingTests.test_cannot_cancel_after_event_has_started) ... ok
+test_freed_seats_can_be_booked_again (bookings.tests.CancelBookingTests.test_freed_seats_can_be_booked_again) ... ok
+test_other_users_cannot_cancel_the_booking (bookings.tests.CancelBookingTests.test_other_users_cannot_cancel_the_booking) ... ok
+test_owner_can_cancel_and_seats_are_restored (bookings.tests.CancelBookingTests.test_owner_can_cancel_and_seats_are_restored) ... ok
+test_unknown_booking_is_404 (bookings.tests.CancelBookingTests.test_unknown_booking_is_404) ... ok
+test_can_cancel_flag_is_false_once_event_started (bookings.tests.MyBookingsTests.test_can_cancel_flag_is_false_once_event_started) ... ok
+test_lists_only_the_current_users_bookings_newest_first (bookings.tests.MyBookingsTests.test_lists_only_the_current_users_bookings_newest_first) ... ok
+test_requires_authentication (bookings.tests.MyBookingsTests.test_requires_authentication) ... ok
+test_admin_can_add_seats (events.tests.AddSeatsTests.test_admin_can_add_seats) ... ok
+test_invalid_seat_counts_are_rejected (events.tests.AddSeatsTests.test_invalid_seat_counts_are_rejected) ... ok
+test_regular_user_cannot_add_seats (events.tests.AddSeatsTests.test_regular_user_cannot_add_seats) ... ok
+test_unknown_event_is_404 (events.tests.AddSeatsTests.test_unknown_event_is_404) ... ok
+test_admin_can_create_event (events.tests.CreateEventTests.test_admin_can_create_event) ... ok
+test_anonymous_cannot_create_event (events.tests.CreateEventTests.test_anonymous_cannot_create_event) ... ok
+test_duplicate_event_code_is_case_insensitive (events.tests.CreateEventTests.test_duplicate_event_code_is_case_insensitive) ... ok
+test_duplicate_event_code_is_rejected (events.tests.CreateEventTests.test_duplicate_event_code_is_rejected) ... ok
+test_event_code_is_normalised_to_uppercase (events.tests.CreateEventTests.test_event_code_is_normalised_to_uppercase) ... ok
+test_invalid_values_are_rejected (events.tests.CreateEventTests.test_invalid_values_are_rejected) ... ok
+test_regular_user_cannot_create_event (events.tests.CreateEventTests.test_regular_user_cannot_create_event) ... ok
+test_required_fields (events.tests.CreateEventTests.test_required_fields) ... ok
+test_admin_can_include_past_events (events.tests.ListAndDetailTests.test_admin_can_include_past_events) ... ok
+test_event_exposes_sold_out_and_started_flags (events.tests.ListAndDetailTests.test_event_exposes_sold_out_and_started_flags) ... ok
+test_include_past_is_ignored_for_regular_users (events.tests.ListAndDetailTests.test_include_past_is_ignored_for_regular_users) ... ok
+test_list_requires_authentication (events.tests.ListAndDetailTests.test_list_requires_authentication) ... ok
+test_list_returns_only_upcoming_events_in_date_order (events.tests.ListAndDetailTests.test_list_returns_only_upcoming_events_in_date_order) ... ok
+test_retrieve_event (events.tests.ListAndDetailTests.test_retrieve_event) ... ok
+test_retrieve_missing_event_is_404 (events.tests.ListAndDetailTests.test_retrieve_missing_event_is_404) ... ok
+test_filters_combine (events.tests.SearchTests.test_filters_combine) ... ok
+test_free_text_query_matches_name_or_venue (events.tests.SearchTests.test_free_text_query_matches_name_or_venue) ... ok
+test_invalid_category_is_rejected (events.tests.SearchTests.test_invalid_category_is_rejected) ... ok
+test_invalid_date_is_rejected (events.tests.SearchTests.test_invalid_date_is_rejected) ... ok
+test_invalid_price_is_rejected (events.tests.SearchTests.test_invalid_price_is_rejected) ... ok
+test_list_endpoint_accepts_the_same_filters (events.tests.SearchTests.test_list_endpoint_accepts_the_same_filters) ... ok
+test_search_by_category (events.tests.SearchTests.test_search_by_category) ... ok
+test_search_by_date_range (events.tests.SearchTests.test_search_by_date_range) ... ok
+test_search_by_datetime_range (events.tests.SearchTests.test_search_by_datetime_range) ... ok
+test_search_by_name (events.tests.SearchTests.test_search_by_name) ... ok
+test_search_by_price_range (events.tests.SearchTests.test_search_by_price_range) ... ok
+test_search_by_venue (events.tests.SearchTests.test_search_by_venue) ... ok
+test_search_excludes_past_events (events.tests.SearchTests.test_search_excludes_past_events) ... ok
+test_search_requires_authentication (events.tests.SearchTests.test_search_requires_authentication) ... ok
+test_admin_can_delete_event (events.tests.UpdateAndDeleteTests.test_admin_can_delete_event) ... ok
+test_admin_can_update_event (events.tests.UpdateAndDeleteTests.test_admin_can_update_event) ... ok
+test_delete_missing_event_is_404 (events.tests.UpdateAndDeleteTests.test_delete_missing_event_is_404) ... ok
+test_regular_user_cannot_update_or_delete (events.tests.UpdateAndDeleteTests.test_regular_user_cannot_update_or_delete) ... ok
+test_update_may_keep_the_events_own_code (events.tests.UpdateAndDeleteTests.test_update_may_keep_the_events_own_code) ... ok
+test_update_to_another_events_code_is_rejected (events.tests.UpdateAndDeleteTests.test_update_to_another_events_code_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 74 tests in 47.257s
+
+OK
+Destroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+ OK
+System check identified no issues (0 silenced).
